@@ -69,11 +69,16 @@ function talkItems(lang) {
 
 const translations = {
   es: {
-    nav: { about: "Biograf&iacute;a", research: "Investigaci&oacute;n", publications: "Producci&oacute;n cient&iacute;fica", talks: "Charlas", teaching: "Docencia", cv: "Trayectoria", contact: "Contacto", downloadCv: "Curriculum Vitae" },
+    nav: { about: "Biograf&iacute;a", research: "Investigaci&oacute;n", publications: "Producci&oacute;n cient&iacute;fica", ongoing: "En curso", talks: "Charlas", teaching: "Docencia", cv: "Trayectoria", contact: "Contacto", downloadCv: "Curriculum Vitae" },
     hero: { name: "Danny Mallitasig", role: "Doctorando en Matem&aacute;ticas", team: "Analyse harmonique, multifractale et diophantienne", btnDownloadCv: "Ver CV acad&eacute;mico", thesesRecord: "Ficha oficial en Theses.fr", copyEmail: "Copiar correo institucional", emailCopied: "Correo copiado al portapapeles", statusBadge: "Doctorado en curso desde 2024", officeBadge: "Despacho: P2 244 — UPEC" },
     about: { title: "Perfil acad&eacute;mico", subtitle: "Afiliaci&oacute;n, tesis y l&iacute;neas de trabajo", p1: "Danny Mallitasig es doctorando en matem&aacute;ticas en el <strong>LAMA (UMR CNRS 8050)</strong> de la <strong>Universit&eacute; Paris-Est Cr&eacute;teil (UPEC)</strong>.", p2: "La ficha oficial de LAMA indica que pertenece al equipo de <em>Analyse harmonique, multifractale et diophantienne</em> y que su tesis est&aacute; dirigida por St&eacute;phane Seuret y Athanasios Batakis.", p3: "Su trabajo aborda problemas de an&aacute;lisis multifractal, regularidad local y teor&iacute;a geom&eacute;trica de la medida. Esta p&aacute;gina enlaza &uacute;nicamente registros y materiales p&uacute;blicos.", p4: "Tambi&eacute;n aparece en materiales docentes publicados por AMARUN y en registros oficiales de actividades matem&aacute;ticas internacionales.", thesisCardTitle: "Tesis doctoral", thesisTitle: "Prescription de comportements multifractals", thesisTitleTrans: "Registro p&uacute;blico en Theses.fr", thesisDirectors: "Directores: St&eacute;phane Seuret &amp; Athanasios Batakis", thesesUrlLabel: "Abrir registro en Theses.fr", quickFactsTitle: "Datos p&uacute;blicos", facts: [{ label: "Instituci&oacute;n", val: "UPEC" }, { label: "Laboratorio", val: "LAMA — UMR CNRS 8050" }, { label: "Equipo", val: "Analyse harmonique, multifractale et diophantienne" }, { label: "Despacho", val: "P2 244" }, { label: "Correo", val: "danny.mallitasig@u-pec.fr" }] },
     research: { title: "L&iacute;neas de investigaci&oacute;n", subtitle: "An&aacute;lisis, regularidad y geometr&iacute;a fractal", intro: "La descripci&oacute;n resume las &aacute;reas que aparecen en la ficha de LAMA y en el programa de ANAIS 2025." },
     publications: { title: "Publicaciones", subtitle: "Trabajos declarados en el CV", filterAll: "Todos", filterPreprints: "Preprints", filterThesis: "Tesis", filterPedagogy: "Docencia", copyBibtex: "Copiar BibTeX", viewThesesFr: "Abrir fuente oficial", viewAmarunRecord: "Abrir en AMARUN", abstract: "Descripci&oacute;n" },
+    ongoing: {
+  title: "Trabajo en curso",
+  subtitle: "Proyectos activos de investigaci&oacute;n",
+  statusBadge: "En curso"
+},
     talks: { title: "Charlas y actividades", subtitle: "Participaciones con programa o p&aacute;gina oficial", verifiedBadge: "Fuente p&uacute;blica" },
     teaching: { title: "Docencia", outreachSectionTitle: "Actividades de divulgaci&oacute;n", subtitle: "Materiales y actividades verificables", universityTitle: "Docencia universitaria", outreachTitle: "Actividades de divulgaci&oacute;n", courses: [{ name: "Introducci&oacute;n a la teor&iacute;a geom&eacute;trica de la medida", institution: "Master · Summer School AMARUN", period: "2025", desc: "<span class='font-semibold'>Lecturas:</span> <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion1.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 1</a> · <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion2.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 2</a> · <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion3.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 3</a>" }], outreach: [{ name: "European Girls' Mathematical Olympiad (EGMO 2026)", role: "Gu&iacute;a de Eslovenia", link: sources.egmo, desc: "La p&aacute;gina oficial de EGMO 2026 registra a Danny Mallitasig como gu&iacute;a de la delegaci&oacute;n de Eslovenia." }] },
     cvSection: { title: "Trayectoria acad&eacute;mica", subtitle: "Hitos respaldados por fuentes p&uacute;blicas", downloadPrompt: "Consulta el CV acad&eacute;mico:", timeline: [{ year: "Desde 2024", title: "Doctorado en Matem&aacute;ticas", institution: "UPEC — LAMA (UMR CNRS 8050)", detail: "Tesis: Prescription de comportements multifractals. Direcci&oacute;n: St&eacute;phane Seuret y Athanasios Batakis." }, { year: "2024", title: "Master 2", institution: "Universit&eacute; Gustave Eiffel", detail: "Memoria: Prescription of multifractal behavior of functions and measures. Registro p&uacute;blico en AMARUN." }, { year: "2025", title: "Material docente AMARUN", institution: "Comisi&oacute;n de Pedagog&iacute;a", detail: "Lecciones de teor&iacute;a geom&eacute;trica de la medida con enlace p&uacute;blico." }] },
@@ -81,11 +86,16 @@ const translations = {
     footer: { copyright: "Danny Mallitasig — Doctorando, LAMA / UPEC.", affiliations: "UPEC · LAMA · AMARUN", note: "Contenido revisado contra fuentes p&uacute;blicas enlazadas." }
   },
   en: {
-    nav: { about: "Biography", research: "Research", publications: "Scientific work", talks: "Talks", teaching: "Teaching", cv: "Background", contact: "Contact", downloadCv: "Academic CV" },
+    nav: { about: "Biography", research: "Research", publications: "Scientific work", ongoing: "Ongoing work", talks: "Talks", teaching: "Teaching", cv: "Background", contact: "Contact", downloadCv: "Academic CV" },
     hero: { name: "Danny Mallitasig", role: "PhD student in Mathematics", team: "Harmonic, multifractal and Diophantine analysis", btnDownloadCv: "View academic CV", thesesRecord: "Official Theses.fr record", copyEmail: "Copy institutional email", emailCopied: "Email copied to clipboard", statusBadge: "PhD in progress since 2024", officeBadge: "Office: P2 244 — UPEC" },
     about: { title: "Academic profile", subtitle: "Affiliation, thesis and research areas", p1: "My name is Danny Mallitasig. I hold a degree in Mathematics from the Escuela Polit&eacute;cnica Nacional (Ecuador). I was awarded the Labex B&eacute;zout Excellence Scholarship to pursue my Master's degree at Universit&eacute; Gustave Eiffel. I am currently a PhD student at Paris-Est Cr&eacute;teil University, within the laboratory <a href='https://lama-umr8050.fr/' target='_blank' rel='noopener noreferrer'>LAMA</a>, and a recipient of the MathPhDInFrance (Marie Sklodowska-Curie) fellowship awarded by the Fondation Sciences Math&eacute;matiques de Paris (FSMP).", p2: "My research interests lie in multifractal and harmonic analysis. My doctoral research focuses on the prescription of multivariate multifractal behavior, under the supervision of <a href='https://sites.math.u-pem.fr/sseuret/' target='_blank' rel='noopener noreferrer'>St&eacute;phane Seuret</a> and <a href='https://www.idpoisson.fr/batakis/' target='_blank' rel='noopener noreferrer'>Athanasios Batakis</a>.", p3: "I am a member of the research group &quot;Grupo de An&aacute;lisis y Ecuaciones en Derivadas Parciales (<a href='https://amarun.org/index.php/actividades/grupos-de-investigacion/35-actividades/grupos-de-investigacion/ganedp/169-ganedp-2' target='_blank' rel='noopener noreferrer'>GANEDP</a>)&quot;.", p4: "", thesisCardTitle: "Doctoral thesis", thesisTitle: "Prescription de comportements multifractals", thesisTitleTrans: "Public record at Theses.fr", thesisDirectors: "Supervisors: St&eacute;phane Seuret &amp; Athanasios Batakis", thesesUrlLabel: "Open Theses.fr record", quickFactsTitle: "Public facts", facts: [{ label: "Institution", val: "UPEC" }, { label: "Laboratory", val: "LAMA — UMR CNRS 8050" }, { label: "Team", val: "Harmonic, multifractal and Diophantine analysis" }, { label: "Office", val: "P2 244" }, { label: "Email", val: "danny.mallitasig@u-pec.fr" }] },
     research: { title: "Research areas", subtitle: "Analysis, regularity and fractal geometry", intro: "This summary reflects the areas named in the LAMA profile and the ANAIS 2025 programme." },
     publications: { title: "Publications", subtitle: "Works listed in the CV", filterAll: "All", filterPreprints: "Preprints", filterThesis: "Theses", filterPedagogy: "Teaching", copyBibtex: "Copy BibTeX", viewThesesFr: "Open official source", viewAmarunRecord: "Open on AMARUN", abstract: "Description" },
+    ongoing: {
+  title: "Ongoing work",
+  subtitle: "Active research projects",
+  statusBadge: "Ongoing"
+},
     talks: { title: "Talks and activities", subtitle: "Participation with an official programme or page", verifiedBadge: "Public source" },
     teaching: { title: "Teaching", outreachSectionTitle: "Outreach activities", subtitle: "Verifiable materials and activities", universityTitle: "University teaching", outreachTitle: "Outreach activities", courses: [{ name: "Introduction to Geometric Measure Theory", institution: "Master · Summer School AMARUN", period: "2025", desc: "<span class='font-semibold'>Lectures:</span> <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion1.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 1</a> · <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion2.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 2</a> · <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion3.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 3</a>" }], outreach: [{ name: "European Girls' Mathematical Olympiad (EGMO 2026)", role: "Guide for Slovenia", link: sources.egmo, desc: "The official EGMO 2026 page lists Danny Mallitasig as a guide for the Slovenian delegation." }] },
     cvSection: { title: "Academic background", subtitle: "Milestones supported by public sources", downloadPrompt: "View the academic CV:", timeline: [{ year: "Since 2024", title: "PhD in Mathematics", institution: "UPEC — LAMA (UMR CNRS 8050)", detail: "Thesis: Prescription de comportements multifractals. Supervisors: St&eacute;phane Seuret and Athanasios Batakis." }, { year: "2024", title: "Master 2", institution: "Universit&eacute; Gustave Eiffel", detail: "Thesis: Prescription of multifractal behavior of functions and measures. Public AMARUN record." }, { year: "2025", title: "AMARUN teaching material", institution: "Pedagogical Committee", detail: "Lessons on geometric measure theory with a public link." }] },
@@ -93,11 +103,16 @@ const translations = {
     footer: { copyright: "Danny Mallitasig — PhD student, LAMA / UPEC.", affiliations: "UPEC · LAMA · AMARUN", note: "Content checked against the linked public sources." }
   },
   fr: {
-    nav: { about: "Profil", research: "Recherche", publications: "Travaux", talks: "Expos&eacute;s", teaching: "Enseignement", cv: "Parcours", contact: "Contact", downloadCv: "CV acad&eacute;mique" },
+    nav: { about: "Profil", research: "Recherche", publications: "Travaux", ongoing: "Travaux en cours", talks: "Expos&eacute;s", teaching: "Enseignement", cv: "Parcours", contact: "Contact", downloadCv: "CV acad&eacute;mique" },
     hero: { name: "Danny Mallitasig", role: "Doctorant en math&eacute;matiques", team: "Analyse harmonique, multifractale et diophantienne", btnDownloadCv: "Voir le CV acad&eacute;mique", thesesRecord: "Notice officielle Theses.fr", copyEmail: "Copier le courriel institutionnel", emailCopied: "Courriel copi&eacute;", statusBadge: "Doctorat en pr&eacute;paration depuis 2024", officeBadge: "Bureau : P2 244 — UPEC" },
     about: { title: "Profil acad&eacute;mique", subtitle: "Affiliation, th&egrave;se et domaines de recherche", p1: "Danny Mallitasig est doctorant en math&eacute;matiques au <strong>LAMA (UMR CNRS 8050)</strong>, &agrave; l'<strong>Universit&eacute; Paris-Est Cr&eacute;teil (UPEC)</strong>.", p2: "La fiche officielle du LAMA le rattache &agrave; l'&eacute;quipe Analyse harmonique, multifractale et diophantienne et indique St&eacute;phane Seuret et Athanasios Batakis comme directeurs.", p3: "Ses travaux concernent l'analyse multifractale, la r&eacute;gularit&eacute; locale et la th&eacute;orie g&eacute;om&eacute;trique de la mesure. Cette page ne renvoie qu'&agrave; des sources publiques.", p4: "Il appara&icirc;t &eacute;galement dans des documents p&eacute;dagogiques publi&eacute;s par AMARUN et dans des programmes officiels.", thesisCardTitle: "Th&egrave;se de doctorat", thesisTitle: "Prescription de comportements multifractals", thesisTitleTrans: "Notice publique sur Theses.fr", thesisDirectors: "Directeurs : St&eacute;phane Seuret &amp; Athanasios Batakis", thesesUrlLabel: "Ouvrir la notice Theses.fr", quickFactsTitle: "Informations publiques", facts: [{ label: "Institution", val: "UPEC" }, { label: "Laboratoire", val: "LAMA — UMR CNRS 8050" }, { label: "&Eacute;quipe", val: "Analyse harmonique, multifractale et diophantienne" }, { label: "Bureau", val: "P2 244" }, { label: "Courriel", val: "danny.mallitasig@u-pec.fr" }] },
     research: { title: "Domaines de recherche", subtitle: "Analyse, r&eacute;gularit&eacute; et g&eacute;om&eacute;trie fractale", intro: "Ce r&eacute;sum&eacute; reprend les domaines mentionn&eacute;s par le LAMA et dans le programme ANAIS 2025." },
     publications: { title: "Publications", subtitle: "Travaux indiqu&eacute;s dans le CV", filterAll: "Tous", filterPreprints: "Pr&eacute;publications", filterThesis: "Th&egrave;ses", filterPedagogy: "P&eacute;dagogie", copyBibtex: "Copier BibTeX", viewThesesFr: "Ouvrir la source officielle", viewAmarunRecord: "Ouvrir sur AMARUN", abstract: "Description" },
+    ongoing: {
+  title: "Travaux en cours",
+  subtitle: "Projets de recherche en cours",
+  statusBadge: "En cours"
+},
     talks: { title: "Expos&eacute;s et activit&eacute;s", subtitle: "Participations avec programme ou page officielle", verifiedBadge: "Source publique" },
     teaching: { title: "Enseignement", outreachSectionTitle: "Activit&eacute;s de m&eacute;diation", subtitle: "Documents et activit&eacute;s v&eacute;rifiables", universityTitle: "Enseignement universitaire", outreachTitle: "Activit&eacute;s de m&eacute;diation", courses: [{ name: "Introduction &agrave; la th&eacute;orie g&eacute;om&eacute;trique de la mesure", institution: "Master · Summer School AMARUN", period: "2025", desc: "<span class='font-semibold'>Lectures :</span> <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion1.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 1</a> · <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion2.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 2</a> · <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion3.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 3</a>" }], outreach: [{ name: "European Girls' Mathematical Olympiad (EGMO 2026)", role: "Guide de la Slov&eacute;nie", link: sources.egmo, desc: "La page officielle d'EGMO 2026 indique Danny Mallitasig comme guide de la d&eacute;l&eacute;gation slov&egrave;ne." }] },
     cvSection: { title: "Parcours acad&eacute;mique", subtitle: "Rep&egrave;res soutenus par des sources publiques", downloadPrompt: "Consultez le CV acad&eacute;mique :", timeline: [{ year: "Depuis 2024", title: "Doctorat en math&eacute;matiques", institution: "UPEC — LAMA (UMR CNRS 8050)", detail: "Th&egrave;se : Prescription de comportements multifractals. Directeurs : St&eacute;phane Seuret et Athanasios Batakis." }, { year: "2024", title: "Master 2", institution: "Universit&eacute; Gustave Eiffel", detail: "M&eacute;moire : Prescription of multifractal behavior of functions and measures. Notice publique AMARUN." }, { year: "2025", title: "Document p&eacute;dagogique AMARUN", institution: "Commission de P&eacute;dagogie", detail: "Le&ccedil;ons de th&eacute;orie g&eacute;om&eacute;trique de la mesure avec lien public." }] },
@@ -110,6 +125,68 @@ function cvPublicationItems(lang) {
   return [
     { id: "pub-bivariate-2025", type: "preprint", title: "Prescription of bivariate multifractal spectrum", authors: "S. Seuret, D. Mallitasig", venue: "Proceedings of the conference IWW25", year: "2025", citation: "S. Seuret, D. Mallitasig. Prescription of bivariate multifractal spectrum. Proceedings of the conference IWW25, 2025.", officialUrl: "https://sites.math.u-pem.fr/sseuret/publications/Prescription-bivariate.pdf", awardNote: { label: "This paper was awarded with the", linkText: "Best paper award of IWW25", url: "https://iww.itu.edu.tr/" }, bibtex: "@inproceedings{seuret2025bivariate,\n  title={Prescription of bivariate multifractal spectrum},\n  author={Seuret, S. and Mallitasig, D.},\n  booktitle={Proceedings of the conference IWW25},\n  year={2025}\n}" },
     { id: "pub-multivariate-2026", type: "preprint", title: "Prescription of Multivariate Multifractal Behavior", authors: "D. Mallitasig", venue: "Preprint", year: "2026", citation: "D. Mallitasig. Prescription of Multivariate Multifractal Behavior [Preprint]. 2026.", officialUrl: "https://hal.science/hal-05585092v1/document", bibtex: "@article{mallitasig2026multivariate,\n  title={Prescription of Multivariate Multifractal Behavior},\n  author={Mallitasig, D.},\n  year={2026},\n  note={Preprint}\n}" }
+  ];
+}
+
+function ongoingWorkItems(lang) {
+  const copy = {
+    es: {
+      ongoingBadge: "Trabajo en curso",
+      jointWith: "Trabajo conjunto con",
+      jointWithTwo: "Trabajo conjunto con"
+    },
+    en: {
+      ongoingBadge: "Ongoing work",
+      jointWith: "Joint work with",
+      jointWithTwo: "Joint work with"
+    },
+    fr: {
+      ongoingBadge: "Travaux en cours",
+      jointWith: "Travail en collaboration avec",
+      jointWithTwo: "Travail en collaboration avec"
+    }
+  }[lang];
+
+  return [
+    {
+      id: "ongoing-typical-homeomorphisms",
+      type: "ongoing",
+      title: "Multifractal analysis of typical homeomorphisms in the unit square",
+      authors: "Danny Mallitasig",
+      collaborators:
+        lang === "es"
+          ? "Trabajo conjunto con Z. Buczolich y S. Seuret"
+          : lang === "fr"
+          ? "Travail en collaboration avec Z. Buczolich et S. Seuret"
+          : "Joint work with Z. Buczolich and S. Seuret",
+      venue: copy.ongoingBadge,
+      year: "2026+"
+    },
+    {
+      id: "ongoing-bivariate-formalism",
+      type: "ongoing",
+      title:
+        "Prescription of bivariate multifractal spectrum of two measures satisfying the multifractal formalism",
+      authors: "Danny Mallitasig",
+      collaborators: "",
+      venue: copy.ongoingBadge,
+      year: "2026+"
+    },
+    {
+      id: "ongoing-harmonic-measures-cantor",
+      type: "ongoing",
+      title:
+        "Multifractal analysis of harmonic measures supported on Cantor-type sets",
+      authors: "Danny Mallitasig",
+      collaborators:
+        lang === "es"
+          ? "Trabajo conjunto con A. Batakis"
+          : lang === "fr"
+          ? "Travail en collaboration avec A. Batakis"
+          : "Joint work with A. Batakis",
+      venue: copy.ongoingBadge,
+      year: "2026+"
+    }
   ];
 }
 
