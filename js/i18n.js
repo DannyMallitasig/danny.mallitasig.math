@@ -156,7 +156,7 @@ function cvTeachingItems(lang) {
       { name: "European Girls&rsquo; Mathematical Olympiad (EGMO 2026)", link: sources.egmo, desc: "I participated as a volunteer in the European Girls&rsquo; Mathematical Olympiad (EGMO 2026) in Bordeaux, France, from 9 to 15 April 2026." },
       { name: "&lsquo;Mots &agrave; Croquer&rsquo; festival in Saint-Denis (2025)", desc: "I participated in a storytelling festival for children at an elementary school in Saint-Denis. We read the text &ldquo;The Math Demon&rdquo; and then discussed mathematics with the children." },
       { name: "Association of Mathematics and Applied Mathematics Students of the Escuela Polit&eacute;cnica Nacional", desc: lang === "en" ? "I was Vice President of Outreach of the Association of Mathematics and Applied Mathematics Students from 2022 to 2023 at the Escuela Polit&eacute;cnica Nacional." : "J'ai &eacute;t&eacute; vice-pr&eacute;sident de la m&eacute;diation de l'Association of Mathematics and Applied Mathematics Students de 2022 &agrave; 2023 &agrave; l'Escuela Polit&eacute;cnica Nacional." },
-    ]
+    ],
   };
 }
 
