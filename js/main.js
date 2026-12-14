@@ -13,7 +13,26 @@ class AcademicApp {
     this.initTheme();
     this.init();
   }
+renderOngoing() {
+    const container = document.getElementById('ongoingList');
+    if (!container) return;
+    const t = translations[this.currentLang].ongoing;
+    if (!t || !Array.isArray(t.items)) return;
 
+    container.innerHTML = t.items.map(item => `
+      <div class="academic-card p-5 space-y-1.5">
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+          <span class="font-mono font-semibold text-blue-900 dark:text-blue-400">${item.year}</span>
+        </div>
+        <h4 class="text-base md:text-lg font-bold font-serif text-slate-900 dark:text-white">
+          ${item.title}
+        </h4>
+        ${item.note ? `<p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">${item.note}</p>` : ''}
+      </div>
+    `).join('');
+
+    if (window.lucide) window.lucide.createIcons();
+  }
   init() {
     document.addEventListener('DOMContentLoaded', () => {
       this.bindEvents();
@@ -111,6 +130,7 @@ class AcademicApp {
 
     // Re-render dynamic sections
     this.renderPublications();
+    this.renderOngoing();
     this.renderTalks();
     this.renderTeaching();
     this.renderTimeline();
