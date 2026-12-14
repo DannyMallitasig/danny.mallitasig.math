@@ -76,8 +76,22 @@ const translations = {
     publications: { title: "Publicaciones", subtitle: "Trabajos declarados en el CV", filterAll: "Todos", filterPreprints: "Preprints", filterThesis: "Tesis", filterPedagogy: "Docencia", copyBibtex: "Copiar BibTeX", viewThesesFr: "Abrir fuente oficial", viewAmarunRecord: "Abrir en AMARUN", abstract: "Descripci&oacute;n" },
     ongoing: {
   title: "Trabajo en curso",
-  subtitle: "Proyectos activos de investigaci&oacute;n",
-  statusBadge: "En curso"
+  items: [
+    {
+      year: "2026+",
+      title: "Multifractal analysis of typical homeomorphisms in $[0,1]^2$",
+      note: "Trabajo conjunto con Z. Buczolich y S. Seuret"
+    },
+    {
+      year: "2026+",
+      title: "Prescription of bivariate multifractal spectrum of two measures satisfying the multifractal formalism"
+    },
+    {
+      year: "2026+",
+      title: "Multifractal analysis of harmonic measures supported on Cantor-type sets",
+      note: "Trabajo conjunto con A. Batakis"
+    }
+  ]
 },
     talks: { title: "Charlas y actividades", subtitle: "Participaciones con programa o p&aacute;gina oficial", verifiedBadge: "Fuente p&uacute;blica" },
     teaching: { title: "Docencia", outreachSectionTitle: "Actividades de divulgaci&oacute;n", subtitle: "Materiales y actividades verificables", universityTitle: "Docencia universitaria", outreachTitle: "Actividades de divulgaci&oacute;n", courses: [{ name: "Introducci&oacute;n a la teor&iacute;a geom&eacute;trica de la medida", institution: "Master · Summer School AMARUN", period: "2025", desc: "<span class='font-semibold'>Lecturas:</span> <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion1.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 1</a> · <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion2.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 2</a> · <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion3.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 3</a>" }], outreach: [{ name: "European Girls' Mathematical Olympiad (EGMO 2026)", role: "Gu&iacute;a de Eslovenia", link: sources.egmo, desc: "La p&aacute;gina oficial de EGMO 2026 registra a Danny Mallitasig como gu&iacute;a de la delegaci&oacute;n de Eslovenia." }] },
@@ -93,8 +107,22 @@ const translations = {
     publications: { title: "Publications", subtitle: "Works listed in the CV", filterAll: "All", filterPreprints: "Preprints", filterThesis: "Theses", filterPedagogy: "Teaching", copyBibtex: "Copy BibTeX", viewThesesFr: "Open official source", viewAmarunRecord: "Open on AMARUN", abstract: "Description" },
     ongoing: {
   title: "Ongoing work",
-  subtitle: "Active research projects",
-  statusBadge: "Ongoing"
+  items: [
+    {
+      year: "2026+",
+      title: "Multifractal analysis of typical homeomorphisms in $[0,1]^2$",
+      note: "Joint work with Z. Buczolich and S. Seuret"
+    },
+    {
+      year: "2026+",
+      title: "Prescription of bivariate multifractal spectrum of two measures satisfying the multifractal formalism"
+    },
+    {
+      year: "2026+",
+      title: "Multifractal analysis of harmonic measures supported on Cantor-type sets",
+      note: "Joint work with A. Batakis"
+    }
+  ]
 },
     talks: { title: "Talks and activities", subtitle: "Participation with an official programme or page", verifiedBadge: "Public source" },
     teaching: { title: "Teaching", outreachSectionTitle: "Outreach activities", subtitle: "Verifiable materials and activities", universityTitle: "University teaching", outreachTitle: "Outreach activities", courses: [{ name: "Introduction to Geometric Measure Theory", institution: "Master · Summer School AMARUN", period: "2025", desc: "<span class='font-semibold'>Lectures:</span> <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion1.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 1</a> · <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion2.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 2</a> · <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion3.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 3</a>" }], outreach: [{ name: "European Girls' Mathematical Olympiad (EGMO 2026)", role: "Guide for Slovenia", link: sources.egmo, desc: "The official EGMO 2026 page lists Danny Mallitasig as a guide for the Slovenian delegation." }] },
@@ -110,8 +138,22 @@ const translations = {
     publications: { title: "Publications", subtitle: "Travaux indiqu&eacute;s dans le CV", filterAll: "Tous", filterPreprints: "Pr&eacute;publications", filterThesis: "Th&egrave;ses", filterPedagogy: "P&eacute;dagogie", copyBibtex: "Copier BibTeX", viewThesesFr: "Ouvrir la source officielle", viewAmarunRecord: "Ouvrir sur AMARUN", abstract: "Description" },
     ongoing: {
   title: "Travaux en cours",
-  subtitle: "Projets de recherche en cours",
-  statusBadge: "En cours"
+  items: [
+    {
+      year: "2026+",
+      title: "Multifractal analysis of typical homeomorphisms in $[0,1]^2$",
+      note: "Travail en collaboration avec Z. Buczolich et S. Seuret"
+    },
+    {
+      year: "2026+",
+      title: "Prescription of bivariate multifractal spectrum of two measures satisfying the multifractal formalism"
+    },
+    {
+      year: "2026+",
+      title: "Multifractal analysis of harmonic measures supported on Cantor-type sets",
+      note: "Travail en collaboration avec A. Batakis"
+    }
+  ]
 },
     talks: { title: "Expos&eacute;s et activit&eacute;s", subtitle: "Participations avec programme ou page officielle", verifiedBadge: "Source publique" },
     teaching: { title: "Enseignement", outreachSectionTitle: "Activit&eacute;s de m&eacute;diation", subtitle: "Documents et activit&eacute;s v&eacute;rifiables", universityTitle: "Enseignement universitaire", outreachTitle: "Activit&eacute;s de m&eacute;diation", courses: [{ name: "Introduction &agrave; la th&eacute;orie g&eacute;om&eacute;trique de la mesure", institution: "Master · Summer School AMARUN", period: "2025", desc: "<span class='font-semibold'>Lectures :</span> <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion1.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 1</a> · <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion2.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 2</a> · <a href='https://amarun.org/images/amarun/materiales/EDP/teoria-medida/2025-Mallitasig-Teoria-geometrica-de-la-medida/2025-Mallitasig-Leccion3.pdf' target='_blank' rel='noopener noreferrer' class='text-blue-800 dark:text-blue-400 hover:underline'>Lecture 3</a>" }], outreach: [{ name: "European Girls' Mathematical Olympiad (EGMO 2026)", role: "Guide de la Slov&eacute;nie", link: sources.egmo, desc: "La page officielle d'EGMO 2026 indique Danny Mallitasig comme guide de la d&eacute;l&eacute;gation slov&egrave;ne." }] },
